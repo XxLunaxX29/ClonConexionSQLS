@@ -1,0 +1,63 @@
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Conexion Servidores.exe
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Conexion Servidores.deps.json
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Conexion Servidores.runtimeconfig.json
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Conexion Servidores.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Conexion Servidores.pdb
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\Npgsql.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.csproj.AssemblyReference.cache
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.AssemblyInfoInputs.cache
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.AssemblyInfo.cs
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.csproj.CoreCompileInputs.cache
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.sourcelink.json
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion.9FDA992A.Up2Date
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\refint\Conexion Servidores.dll
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.pdb
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\Conexion Servidores.genruntimeconfig.cache
+C:\Users\josel\Source\Repos\Conexion-Servidores.Clon\Conexion Servidores\obj\Debug\net8.0\ref\Conexion Servidores.dll
